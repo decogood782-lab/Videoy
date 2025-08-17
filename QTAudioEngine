@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بازار گوشی - خرید و فروش گوشی دست دوم</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Vazirmatn', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-reverse space-x-4">
+                    <div class="text-2xl">📱</div>
+                    <h1 class="text-2xl font-bold">بازار گوشی</h1>
+                </div>
+                <nav class="hidden md:flex space-x-reverse space-x-6">
+                    <a href="#" class="hover:text-blue-200 transition-colors">خانه</a>
+                    <a href="#" class="hover:text-blue-200 transition-colors">خرید</a>
+                    <a href="#" class="hover:text-blue-200 transition-colors">فروش</a>
+                    <a href="#" class="hover:text-blue-200 transition-colors">تماس</a>
+                </nav>
+                <div class="flex space-x-reverse space-x-3">
+                    <button class="bg-white text-purple-600 px-4 py-2 rounded-lg font-medium hover:bg-gray-100 transition-colors">ورود</button>
+                    <button class="bg-purple-700 px-4 py-2 rounded-lg font-medium hover:bg-purple-800 transition-colors">ثبت نام</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-4">بهترین مکان برای خرید و فروش گوشی دست دوم</h2>
+            <p class="text-xl mb-8 opacity-90">گوشی مورد نظرت رو پیدا کن یا گوشی قدیمیت رو بفروش</p>
+            <div class="flex justify-center space-x-reverse space-x-4">
+                <button class="bg-white text-purple-600 px-8 py-3 rounded-lg font-bold text-lg hover:bg-gray-100 transition-colors">شروع خرید</button>
+                <button class="border-2 border-white px-8 py-3 rounded-lg font-bold text-lg hover:bg-white hover:text-purple-600 transition-colors">آگهی ثبت کن</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="py-8 bg-white shadow-sm">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex flex-col md:flex-row gap-4">
+                    <div class="flex-1">
+                        <input type="text" placeholder="جستجو برند، مدل یا ویژگی..." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent">
+                    </div>
+                    <select class="px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
+                        <option>همه برندها</option>
+                        <option>آیفون</option>
+                        <option>سامسونگ</option>
+                        <option>شیائومی</option>
+                        <option>هوآوی</option>
+                    </select>
+                    <select class="px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
+                        <option>محدوده قیمت</option>
+                        <option>زیر ۵ میلیون</option>
+                        <option>۵ تا ۱۰ میلیون</option>
+                        <option>۱۰ تا ۲۰ میلیون</option>
+                        <option>بالای ۲۰ میلیون</option>
+                    </select>
+                    <button class="bg-purple-600 text-white px-8 py-3 rounded-lg font-medium hover:bg-purple-700 transition-colors">جستجو</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-12">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-8 text-gray-800">آخرین آگهی‌های ثبت شده</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-xl shadow-md card-hover overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center">
+                        <div class="text-6xl">📱</div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg mb-2">آیفون ۱۳ پرو</h4>
+                        <p class="text-gray-600 text-sm mb-3">۱۲۸ گیگ - آبی - سالم</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-purple-600">۲۸ میلیون</span>
+                            <span class="text-sm text-gray-500">تهران</span>
+                        </div>
+                        <button class="w-full mt-3 bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">مشاهده</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-xl shadow-md card-hover overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+                        <div class="text-6xl">📱</div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg mb-2">سامسونگ S23</h4>
+                        <p class="text-gray-600 text-sm mb-3">۲۵۶ گیگ - مشکی - نو</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-purple-600">۲۲ میلیون</span>
+                            <span class="text-sm text-gray-500">اصفهان</span>
+                        </div>
+                        <button class="w-full mt-3 bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">مشاهده</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-xl shadow-md card-hover overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-green-100 to-green-200 flex items-center justify-center">
+                        <div class="text-6xl">📱</div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg mb-2">شیائومی ۱۳</h4>
+                        <p class="text-gray-600 text-sm mb-3">۱۲۸ گیگ - سفید - عالی</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-purple-600">۱۲ میلیون</span>
+                            <span class="text-sm text-gray-500">مشهد</span>
+                        </div>
+                        <button class="w-full mt-3 bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">مشاهده</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="bg-white rounded-xl shadow-md card-hover overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-red-100 to-red-200 flex items-center justify-center">
+                        <div class="text-6xl">📱</div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg mb-2">آیفون ۱۲</h4>
+                        <p class="text-gray-600 text-sm mb-3">۶۴ گیگ - قرمز - خوب</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-purple-600">۱۸ میلیون</span>
+                            <span class="text-sm text-gray-500">شیراز</span>
+                        </div>
+                        <button class="w-full mt-3 bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">مشاهده</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-12 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-8 text-gray-800">چرا بازار گوشی؟</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="text-5xl mb-4">🔒</div>
+                    <h4 class="text-xl font-bold mb-2">امن و مطمئن</h4>
+                    <p class="text-gray-600">تمام آگهی‌ها بررسی می‌شوند و خریدوفروش کاملاً امن است</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl mb-4">⚡</div>
+                    <h4 class="text-xl font-bold mb-2">سریع و آسان</h4>
+                    <p class="text-gray-600">در کمتر از ۵ دقیقه آگهی خود را ثبت کنید</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl mb-4">💰</div>
+                    <h4 class="text-xl font-bold mb-2">بهترین قیمت</h4>
+                    <p class="text-gray-600">قیمت‌های رقابتی و امکان چانه‌زنی مستقیم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="gradient-bg text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-4">آماده فروش گوشیت هستی؟</h3>
+            <p class="text-xl mb-8 opacity-90">همین الان آگهی ثبت کن و در کمترین زمان بفروش</p>
+            <button class="bg-white text-purple-600 px-8 py-3 rounded-lg font-bold text-lg hover:bg-gray-100 transition-colors">ثبت آگهی رایگان</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-reverse space-x-2 mb-4">
+                        <div class="text-2xl">📱</div>
+                        <h4 class="text-xl font-bold">بازار گوشی</h4>
+                    </div>
+                    <p class="text-gray-400">بهترین پلتفرم خرید و فروش گوشی دست دوم در ایران</p>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-4">لینک‌های مفید</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">درباره ما</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">قوانین</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">راهنما</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">پشتیبانی</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-4">دسته‌بندی‌ها</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">آیفون</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">سامسونگ</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">شیائومی</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">هوآوی</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-4">تماس با ما</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>📞 ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li>📧 info@bazargoshi.ir</li>
+                        <li>📍 تهران، خیابان ولیعصر</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; ۱۴۰۳ بازار گوشی. تمامی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Add smooth scrolling and interactive features
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add click handlers for buttons
+            const buttons = document.querySelectorAll('button');
+            buttons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    if (this.textContent.includes('مشاهده')) {
+                        alert('صفحه جزئیات محصول باز می‌شود');
+                    } else if (this.textContent.includes('ثبت آگهی') || this.textContent.includes('آگهی ثبت کن')) {
+                        alert('صفحه ثبت آگهی باز می‌شود');
+                    } else if (this.textContent.includes('جستجو')) {
+                        alert('نتایج جستجو نمایش داده می‌شود');
+                    } else if (this.textContent.includes('شروع خرید')) {
+                        alert('صفحه محصولات باز می‌شود');
+                    } else if (this.textContent.includes('ورود')) {
+                        alert('صفحه ورود باز می‌شود');
+                    } else if (this.textContent.includes('ثبت نام')) {
+                        alert('صفحه ثبت نام باز می‌شود');
+                    }
+                });
+            });
+
+            // Add search functionality
+            const searchInput = document.querySelector('input[type="text"]');
+            searchInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    alert('جستجو برای: ' + this.value);
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'970b31f9c79bc30b',t:'MTc1NTQ1NDkyOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+                                                                                                                                                                                                                                                                                        
